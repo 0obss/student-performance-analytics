@@ -17,7 +17,7 @@ public class StudentPerformanceAnalytics {
         n = sc.nextInt();
 
         // 3) Loop through marks
-        while (i < n) {
+        while (i < n && i < 100) {
             System.out.print("Enter mark " + (i + 1) + " (0-100): ");
             int mark = sc.nextInt();
 

@@ -46,7 +46,7 @@ public class StudentPerformanceAnalytics {
 
         // 7) If-Else: classify performance trend
         String trend;
-        if (average >= 70) {
+       if (average >= 75) {
             trend = "Strong Performance";
         } else {
             trend = "Needs Improvement";
